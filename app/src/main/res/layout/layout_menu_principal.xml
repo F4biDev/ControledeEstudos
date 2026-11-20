@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -7,24 +6,61 @@
     android:layout_height="match_parent"
     android:gravity="center_vertical"
     android:orientation="vertical"
-    tools:context=".MenuPrincipalActivity">
+    tools:context=".SplashActivity">
 
     <TextView
         android:layout_width="match_parent"
+        android:layout_margin="50dp"
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
         android:text="Menu Principal"
         android:textColor="@color/black"
         android:textSize="45dp"
-        android:layout_margin="100dp"
         android:textStyle="bold" />
 
     <Button
         android:id="@+id/btnVoltar"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Voltar"
-        android:layout_margin="100dp"
-        android:gravity="center_horizontal"/>
+        android:layout_gravity="center_horizontal"
+        android:layout_margin="10dp"
+        android:backgroundTint="#A0E0EF"
+        android:text="Voltar" />
 
+    <Button
+        android:id="@+id/btnSobre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_margin="10dp"
+        android:backgroundTint="#60C1E5"
+        android:text="Sobre" />
+
+    <Button
+        android:id="@+id/btnProdutos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_margin="10dp"
+        android:backgroundTint="#005A9C"
+        android:text="Produtos" />
+
+    <Button
+        android:id="@+id/btnConfiguracoes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_margin="10dp"
+        android:backgroundTint="#1A3263"
+        android:text="Configurações" />
+
+    <Button
+        android:id="@+id/btnVendas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Vendas"
+        android:layout_gravity="center_horizontal"
+        android:layout_margin="10dp"
+        android:backgroundTint="#1B365D"
+        />
 </LinearLayout>
