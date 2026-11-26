@@ -8,39 +8,23 @@
     android:orientation="vertical"
     tools:context=".SplashActivity">
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginLeft="130dp"
-        android:text="Sobre"
-        android:textColor="@color/black"
-        android:textSize="50dp"
-        android:textStyle="bold" />
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginLeft="20dp"
-        android:text="Zelda Ocarina Of Time Remake"
-        android:textColor="#F4BE38"
-        android:textSize="50dp"
-        android:textStyle="bold" />
+
 
     <ImageView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginBottom="260dp"
-        android:src="@drawable/img">
-
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="100dp"
+        android:src="@drawable/img_1">
     </ImageView>
 
     <TextView
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="The Legend of Zelda: Ocarina of Time (remake de 2026 para Nintendo Switch 2, lançado em 5 de novembro de 2026) reconstrói do zero o clássico de 1998 do Nintendo 64 com gráficos renovados, controles modernizados e localização completa em português do Brasil, incluindo dublagem."
-android:layout_marginBottom="200dp"
-        android:textColor="#F4BE38"
-        android:textSize="50dp"
-        android:textStyle="bold" />
+        android:layout_height="match_parent"
+        android:text="CONTROLE DE ESTUDOS"
+        android:textSize="5dp"
+        >
 
+    </TextView>
 </LinearLayout>

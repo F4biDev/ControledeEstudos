@@ -2,6 +2,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
+    android:background="#3B0E4E"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:gravity="center_vertical"
@@ -9,58 +10,97 @@
     tools:context=".SplashActivity">
 
     <TextView
+        android:layout_marginBottom="90dp"
         android:layout_width="match_parent"
-        android:layout_margin="50dp"
         android:layout_height="wrap_content"
-        android:layout_gravity="center_horizontal"
+        android:gravity="center_horizontal"
         android:text="Menu Principal"
-        android:textColor="@color/black"
+        android:textColor="#FFC044"
         android:textSize="45dp"
         android:textStyle="bold" />
 
     <Button
         android:id="@+id/btnVoltar"
-        android:layout_width="wrap_content"
+        android:layout_width="400dp"
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
         android:layout_margin="10dp"
-        android:backgroundTint="#A0E0EF"
-        android:text="Voltar" />
+        android:backgroundTint="#FFC044"
+        android:text="Voltar"
+        app:cornerRadius="8dp"
+        app:strokeColor="#FFC044"
+        app:strokeWidth="2dp" />
 
     <Button
         android:id="@+id/btnSobre"
-        android:layout_width="wrap_content"
+        android:layout_width="400dp"
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
         android:layout_margin="10dp"
-        android:backgroundTint="#60C1E5"
-        android:text="Sobre" />
+        android:backgroundTint="#FFC044"
+        android:text="Sobre"
+        app:cornerRadius="8dp"
+        app:strokeColor="#FFFFFF"
+        app:strokeWidth="2dp" />
 
     <Button
         android:id="@+id/btnProdutos"
-        android:layout_width="wrap_content"
+        android:layout_width="400dp"
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
         android:layout_margin="10dp"
-        android:backgroundTint="#005A9C"
-        android:text="Produtos" />
+        android:backgroundTint="#FFC044"
+        android:text="Produtos"
+        app:cornerRadius="8dp"
+        app:strokeColor="#FFFFFF"
+        app:strokeWidth="2dp" />
 
     <Button
         android:id="@+id/btnConfiguracoes"
-        android:layout_width="wrap_content"
+        android:layout_width="400dp"
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
         android:layout_margin="10dp"
-        android:backgroundTint="#1A3263"
-        android:text="Configurações" />
+        android:backgroundTint="#FFC044"
+        android:text="Configurações"
+        app:cornerRadius="8dp"
+        app:strokeColor="#FFFFFF"
+        app:strokeWidth="2dp" />
 
     <Button
         android:id="@+id/btnVendas"
-        android:layout_width="wrap_content"
+        android:layout_width="400dp"
         android:layout_height="wrap_content"
-        android:text="Vendas"
         android:layout_gravity="center_horizontal"
         android:layout_margin="10dp"
-        android:backgroundTint="#1B365D"
-        />
+        android:backgroundTint="#FFC044"
+        android:text="Vendas"
+        app:cornerRadius="8dp"
+        app:strokeColor="#FFFFFF"
+        app:strokeWidth="2dp" />
+
+    <Button
+        android:id="@+id/btnVoltar"
+        android:layout_width="400dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_margin="10dp"
+        android:backgroundTint="#FFC044"
+        android:text="Voltar"
+        app:cornerRadius="8dp"
+        app:strokeColor="#FFFFFF"
+        app:strokeWidth="2dp" />
+
+    <Button
+        android:id="@+id/btnVoltar"
+        android:layout_width="400dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_margin="10dp"
+        android:backgroundTint="#FFC044"
+        android:text="Voltar"
+        app:cornerRadius="8dp"
+        app:strokeColor="#FFFFFF"
+        app:strokeWidth="2dp" />
+
 </LinearLayout>
