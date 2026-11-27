@@ -87,42 +87,29 @@
             android:maxLength="50" />
     </com.google.android.material.textfield.TextInputLayout>
 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:gravity="center"
-        android:orientation="horizontal">
 
         <Button
             android:id="@+id/btnSalvar"
-            android:layout_width="150dp"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_margin="10dp"
             android:backgroundTint="#FFC044"
-            android:text="Salvar"
+            android:text="Novo Cadastro"
             app:cornerRadius="8dp"
             app:strokeColor="#FFC044"
             app:strokeWidth="2dp" />
 
         <Button
             android:id="@+id/btnLimpar"
-            android:layout_width="150dp"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_margin="10dp"
             android:backgroundTint="#FFC044"
-            android:text="Limpar"
+            android:text="Voltar ao menu"
             app:cornerRadius="8dp"
             app:strokeColor="#FFC044"
             app:strokeWidth="2dp" />
 
-    </LinearLayout>
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center_horizontal"
-        android:text="@string/voltar_ao_menu"
-        android:textColor="#000" />
 
 </LinearLayout>
 
