@@ -32,12 +32,14 @@
     <com.google.android.material.textfield.TextInputLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        app:endIconMode="clear_text">
+        >
 
         <com.google.android.material.textfield.TextInputEditText
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_margin="5dp"
+            android:text="Matemática"
+            android:textColor="@color/white"
             android:inputType="textEmailAddress"
             android:maxLength="50" />
     </com.google.android.material.textfield.TextInputLayout>
@@ -59,6 +61,8 @@
         <com.google.android.material.textfield.TextInputEditText
             android:layout_width="match_parent"
             android:layout_height="70dp"
+            android:text="Exercícios de equação"
+            android:textColor="@color/white"
             android:layout_margin="5dp"
             android:inputType="textEmailAddress"
             android:maxLength="50" />
@@ -80,16 +84,19 @@
         app:endIconMode="clear_text">
 
         <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/HorasEstudadas"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_margin="5dp"
+            android:text="2"
+            android:textColor="@color/white"
             android:inputType="textEmailAddress"
             android:maxLength="50" />
     </com.google.android.material.textfield.TextInputLayout>
 
 
     <Button
-        android:id="@+id/btnSalvar"
+        android:id="@+id/btnNovoCadastro"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_margin="10dp"
@@ -100,7 +107,7 @@
         app:strokeWidth="2dp" />
 
     <Button
-        android:id="@+id/btnLimpar"
+        android:id="@+id/btnVoltarMenu"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_margin="10dp"

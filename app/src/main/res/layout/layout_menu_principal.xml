@@ -20,20 +20,68 @@
         android:textStyle="bold" />
 
     <Button
-        android:id="@+id/btnVoltar"
-        android:layout_width="400dp"
+        android:id="@+id/btnCadastrar"
+        android:layout_width="370dp"
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
         android:layout_margin="10dp"
         android:backgroundTint="#FFC044"
-        android:text="Voltar"
+        android:text="Cadastrar Estudos"
         app:cornerRadius="8dp"
         app:strokeColor="#FFC044"
         app:strokeWidth="2dp" />
 
     <Button
+        android:id="@+id/btnConsultar"
+        android:layout_width="370dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_margin="10dp"
+        android:backgroundTint="#FFC044"
+        android:text="Consultar Estudos"
+        app:cornerRadius="8dp"
+        app:strokeColor="#FFFFFF"
+        app:strokeWidth="2dp" />
+
+    <Button
+        android:id="@+id/btnPerfil"
+        android:layout_width="370dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_margin="10dp"
+        android:backgroundTint="#FFC044"
+        android:text="Perfil do Estudante"
+        app:cornerRadius="8dp"
+        app:strokeColor="#FFFFFF"
+        app:strokeWidth="2dp" />
+
+    <Button
+        android:id="@+id/btnEstatisticas"
+        android:layout_width="370dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_margin="10dp"
+        android:backgroundTint="#FFC044"
+        android:text="Estatísticas"
+        app:cornerRadius="8dp"
+        app:strokeColor="#FFFFFF"
+        app:strokeWidth="2dp" />
+
+    <Button
+        android:id="@+id/btnAjuda"
+        android:layout_width="370dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_margin="10dp"
+        android:backgroundTint="#FFC044"
+        android:text="Ajuda"
+        app:cornerRadius="8dp"
+        app:strokeColor="#FFFFFF"
+        app:strokeWidth="2dp" />
+
+    <Button
         android:id="@+id/btnSobre"
-        android:layout_width="400dp"
+        android:layout_width="370dp"
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
         android:layout_margin="10dp"
@@ -44,61 +92,13 @@
         app:strokeWidth="2dp" />
 
     <Button
-        android:id="@+id/btnProdutos"
-        android:layout_width="400dp"
+        android:id="@+id/btnSair"
+        android:layout_width="370dp"
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
         android:layout_margin="10dp"
         android:backgroundTint="#FFC044"
-        android:text="Produtos"
-        app:cornerRadius="8dp"
-        app:strokeColor="#FFFFFF"
-        app:strokeWidth="2dp" />
-
-    <Button
-        android:id="@+id/btnConfiguracoes"
-        android:layout_width="400dp"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center_horizontal"
-        android:layout_margin="10dp"
-        android:backgroundTint="#FFC044"
-        android:text="Configurações"
-        app:cornerRadius="8dp"
-        app:strokeColor="#FFFFFF"
-        app:strokeWidth="2dp" />
-
-    <Button
-        android:id="@+id/btnVendas"
-        android:layout_width="400dp"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center_horizontal"
-        android:layout_margin="10dp"
-        android:backgroundTint="#FFC044"
-        android:text="Vendas"
-        app:cornerRadius="8dp"
-        app:strokeColor="#FFFFFF"
-        app:strokeWidth="2dp" />
-
-    <Button
-        android:id="@+id/btnVoltar"
-        android:layout_width="400dp"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center_horizontal"
-        android:layout_margin="10dp"
-        android:backgroundTint="#FFC044"
-        android:text="Voltar"
-        app:cornerRadius="8dp"
-        app:strokeColor="#FFFFFF"
-        app:strokeWidth="2dp" />
-
-    <Button
-        android:id="@+id/btnVoltar"
-        android:layout_width="400dp"
-        android:layout_height="wrap_content"
-        android:layout_gravity="center_horizontal"
-        android:layout_margin="10dp"
-        android:backgroundTint="#FFC044"
-        android:text="Voltar"
+        android:text="Sair"
         app:cornerRadius="8dp"
         app:strokeColor="#FFFFFF"
         app:strokeWidth="2dp" />

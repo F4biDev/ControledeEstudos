@@ -3,32 +3,46 @@ package br.com.etecia.myapp;
 import android.content.Intent;
 import android.os.Bundle;
 import android.os.Handler;
+import android.os.Looper;
+import android.widget.ProgressBar;
 
-import androidx.activity.EdgeToEdge;
+
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
 
 public class SplashActivity extends AppCompatActivity {
+
+    private int progresso = 0;
+    private final Handler handler = new Handler(Looper.getMainLooper());
+    private ProgressBar progressBar;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        EdgeToEdge.enable(this);
         setContentView(R.layout.layout_splash);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
-            return insets;
-        });
-        //processo em background
-        new Handler().postDelayed(new Runnable() {
-            @Override
-            public void run() {
-                startActivity(new Intent(SplashActivity.this,LoginActivity.class));
+
+        progressBar = findViewById(R.id.progressBar);
+
+        handler.post(atualizarBarra);
+    }
+
+    private final Runnable atualizarBarra = new Runnable() {
+        @Override
+        public void run() {
+            progresso += 2;
+            progressBar.setProgress(progresso);
+
+            if (progresso < 100) {
+                handler.postDelayed(this, 50);
+            } else {
+                startActivity(new Intent(SplashActivity.this, MenuPrincipalActivity.class));
                 finish();
             }
-        },2000);
+        }
+    };
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        handler.removeCallbacks(atualizarBarra);
     }
 }

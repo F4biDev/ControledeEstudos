@@ -4,7 +4,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-android:background="#7D29BA"
+android:background="#4E1576"
     android:orientation="vertical"
     tools:context=".SplashActivity">
 
@@ -45,10 +45,12 @@ android:background="#7D29BA"
 
         </TextView>
 
-        <ImageView
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
             android:layout_width="match_parent"
-            android:layout_height="match_parent"
-                android:src="@drawable/img_2">
-
-        </ImageView>
+            android:layout_height="12dp"
+            android:max="100"
+            android:progress="0"
+            android:progressTint="#FFC044" />
 </LinearLayout>

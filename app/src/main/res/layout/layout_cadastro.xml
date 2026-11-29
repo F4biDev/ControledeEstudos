@@ -32,6 +32,7 @@ tools:context=".SplashActivity">
     app:endIconMode="clear_text">
 
     <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/Disciplina"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_margin="5dp"
@@ -54,6 +55,7 @@ tools:context=".SplashActivity">
     app:endIconMode="clear_text">
 
     <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/Atividade"
         android:layout_width="match_parent"
         android:layout_height="140dp"
         android:layout_margin="5dp"
@@ -77,6 +79,7 @@ tools:context=".SplashActivity">
     app:endIconMode="clear_text">
 
     <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/HorasEstudadas"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_margin="5dp"
@@ -115,6 +118,7 @@ tools:context=".SplashActivity">
 </LinearLayout>
 
 <TextView
+    android:id="@+id/btnVoltarMenu"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
     android:layout_gravity="center_horizontal"
