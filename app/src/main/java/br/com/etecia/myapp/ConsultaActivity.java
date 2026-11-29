@@ -20,8 +20,6 @@ public class ConsultaActivity extends AppCompatActivity {
         EditText editDisciplina = findViewById(R.id.Disciplina);
         Button btnPesquisar = findViewById(R.id.btnPesquisar);
         TextView txtMateria = findViewById(R.id.Materia);
-        TextView txtAssunto = findViewById(R.id.txtAssunto);
-        TextView txtHoras = findViewById(R.id.txtHoras);
         Button btnVoltarMenu = findViewById(R.id.btnVoltarMenu);
 
         btnPesquisar.setOnClickListener(v -> {
@@ -39,12 +37,8 @@ public class ConsultaActivity extends AppCompatActivity {
 
             if (!disciplina.isEmpty() && disciplina.equalsIgnoreCase(busca)) {
                 txtMateria.setText(disciplina);
-                txtAssunto.setText(atividade);
-                txtHoras.setText("Horas: " + horas);
             } else {
                 txtMateria.setText("");
-                txtAssunto.setText("");
-                txtHoras.setText("");
                 Toast.makeText(this, "Disciplina não encontrada", Toast.LENGTH_SHORT).show();
             }
         });
